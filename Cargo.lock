@@ -632,7 +632,7 @@ dependencies = [
 
 [[package]]
 name = "myhelp-cli"
-version = "0.9.1"
+version = "0.9.2-alpha.1"
 dependencies = [
  "anyhow",
  "clap",
@@ -652,7 +652,7 @@ dependencies = [
 
 [[package]]
 name = "myhelp-core"
-version = "0.9.1"
+version = "0.9.2-alpha.1"
 dependencies = [
  "atomic-write-file",
  "directories",

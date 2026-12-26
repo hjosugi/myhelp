@@ -40,7 +40,7 @@
         {
           myhelp-cli = pkgs.rustPlatform.buildRustPackage {
             pname = "myhelp";
-            version = "0.9.1";
+            version = "0.9.2-alpha.1";
             src = pkgs.lib.cleanSource ./.;
 
             cargoLock.lockFile = ./Cargo.lock;
